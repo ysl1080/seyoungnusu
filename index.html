@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>포항세영누수탐지 | 비파괴 정밀 누수탐지 및 배관공사 전문</title>
+  <meta name="description" content="포항 전 지역 비파괴 정밀 누수탐지. 온수온돌·방수·타일 국가기술자격증 보유 대표 직접 시공. 일상생활배상책임보험 서류 완벽 지원. 상담문의 010-2823-0482" />
+  <meta property="og:title" content="포항세영누수탐지 - 국가기술자격증 보유 대표 직접 시공" />
+  <meta property="og:description" content="못 찾으면 출장비 0원! 최신 정밀 장비 탐지부터 방수·타일 원상복구, 보험 청구 서류까지 원스톱 해결" />
+  <meta property="og:image" content="https://seyoungnusu.co.kr/20240217_092736.jpg" />
+  <meta property="og:url" content="https://seyoungnusu.co.kr" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0f3d7a;
+      --primary-dark: #09264d;
+      --accent: #ff6b00;
+      --accent-hover: #e55e00;
+      --bg-light: #f4f7fb;
+      --text-dark: #1a1f27;
+      --text-gray: #4e5968;
+      --border: #e2e8f0;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-dark);
+      line-height: 1.6;
+      background-color: var(--white);
+      padding-bottom: 76px;
+      word-break: keep-all;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { display: block; width: 100%; object-fit: cover; }
+
+    /* 상단 헤더 */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: var(--primary);
+      color: #fff;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: middle;
+      font-weight: 600;
+    }
+    .header-tel {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    .header-tel:hover { background: var(--accent-hover); }
+
+    /* 히어로 섹션 (실제 현장 배경 적용) */
+    .hero {
+      position: relative;
+      background: linear-gradient(rgba(9, 30, 62, 0.78), rgba(9, 30, 62, 0.85)), url('20240217_092736.jpg') center/cover no-repeat;
+      color: var(--white);
+      padding: 72px 20px 80px;
+      text-align: center;
+    }
+    .hero-inner { max-width: 820px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 6px 15px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: #ffd166;
+    }
+    .hero h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 16px;
+      letter-spacing: -0.8px;
+    }
+    .hero h1 strong { color: #ff9f43; }
+    .hero p {
+      font-size: 1.1rem;
+      color: #f1f5f9;
+      margin-bottom: 32px;
+    }
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+    .btn-main {
+      background: var(--accent);
+      color: #fff;
+      font-size: 1.15rem;
+      font-weight: 800;
+      padding: 16px 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(255, 107, 0, 0.4);
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn-main:hover { background: var(--accent-hover); transform: translateY(-2px); }
+    .btn-sub {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: #fff;
+      font-size: 1.05rem;
+      font-weight: 700;
+      padding: 16px 24px;
+      border-radius: 12px;
+    }
+
+    /* 공통 섹션 스타일 */
+    section { padding: 60px 20px; }
+    .bg-gray { background-color: var(--bg-light); }
+    .container { max-width: 1080px; margin: 0 auto; }
+    .sec-title {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+    .sec-title .sub {
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+    .sec-title h2 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .sec-title p {
+      color: var(--text-gray);
+      margin-top: 8px;
+      font-size: 1rem;
+    }
+
+    /* 핵심 경쟁력 카드 */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      background: #e8f1fc;
+      color: var(--primary);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 16px;
+      font-weight: 800;
+    }
+    .card h3 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--text-dark);
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text-gray);
+    }
+    .tag-list {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      background: #f1f5f9;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* 실제 현장 공정 갤러리 (사진 6장) */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .photo-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .photo-card img {
+      height: 220px;
+      transition: transform 0.3s ease;
+    }
+    .photo-card:hover img {
+      transform: scale(1.03);
+    }
+    .photo-caption {
+      padding: 16px 18px;
+    }
+    .photo-step {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent);
+      background: #fff3eb;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+    .photo-caption h4 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+      color: var(--text-dark);
+    }
+    .photo-caption p {
+      font-size: 0.88rem;
+      color: var(--text-gray);
+    }
+
+    /* 대표 시공사례 Before & After (사진 3장) */
+    .case-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .case-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .case-card img {
+      height: 210px;
+    }
+    .case-body {
+      padding: 18px;
+    }
+    .case-body h4 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .case-body p {
+      font-size: 0.9rem;
+      color: var(--text-gray);
+    }
+
+    /* 유튜브 & 블로그 미디어 허브 */
+    .media-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .media-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .media-box.youtube { border-top: 5px solid #ff0000; }
+    .media-box.blog { border-top: 5px solid #03c75a; }
+    .media-label {
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+    .youtube .media-label { color: #ff0000; }
+    .blog .media-label { color: #03c75a; }
+    .media-box h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .media-box p {
+      font-size: 0.96rem;
+      color: var(--text-gray);
+      margin-bottom: 22px;
+    }
+    .btn-yt, .btn-blog {
+      display: block;
+      text-align: center;
+      padding: 14px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 1rem;
+      color: #fff;
+    }
+    .btn-yt { background: #ff0000; }
+    .btn-yt:hover { background: #d90000; }
+    .btn-blog { background: #03c75a; }
+    .btn-blog:hover { background: #02b351; }
+
+    /* 보험 안내 배너 */
+    .insurance-box {
+      background: #eef4fc;
+      border: 1px solid #c6dcf7;
+      border-radius: 16px;
+      padding: 32px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .insurance-text h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+    .insurance-text p {
+      font-size: 0.98rem;
+      color: var(--text-gray);
+    }
+    .doc-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .doc-badge {
+      background: #fff;
+      border: 1px solid #b6d1f2;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    /* 푸터 */
+    footer {
+      background: #1a1f27;
+      color: #94a3b8;
+      padding: 36px 20px;
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .footer-inner strong { color: #f8fafc; font-size: 1rem; }
+    .footer-info { margin-top: 10px; line-height: 1.8; }
+
+    /* 하단 고정 액션바 */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      display: flex;
+      height: 68px;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+    }
+    .bottom-bar a {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      gap: 8px;
+    }
+    .bar-call {
+      background: var(--accent);
+      color: #fff;
+    }
+    .bar-sms {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .hero { padding: 54px 20px 62px; }
+      .hero h1 { font-size: 1.65rem; }
+      .grid-3, .photo-grid, .case-grid, .media-grid { grid-template-columns: 1fr; }
+      .photo-card img, .case-card img { height: 230px; }
+      .header-tel { font-size: 0.85rem; padding: 7px 11px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 헤더 -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">포항세영누수탐지 <span>대표 직접 시공</span></div>
+      <a href="tel:010-2823-0482" class="header-tel">📞 010-2823-0482</a>
+    </div>
+  </header>
+
+  <!-- 메인 히어로 (실제 청음탐지 현장 사진 배경) -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="badge">포항 전 지역 · 경주 인근 긴급 출동</div>
+      <h1>원인을 못 찾으면 출장비 0원<br /><strong>비파괴 정밀 누수탐지 전문</strong></h1>
+      <p>하청 없는 대표 직접 시공 · 국가기술자격증 3종 보유<br />정밀 장비 탐지부터 배관 보수, 방수·타일 원상복구, 보험 서류까지 한 번에 해결합니다.</p>
+      <div class="hero-btns">
+        <a href="tel:010-2823-0482" class="btn-main">📞 지금 바로 전화상담 (010-2823-0482)</a>
+        <a href="sms:010-2823-0482" class="btn-sub">💬 문자 문의하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 실제 현장 공정 갤러리 (사진 6장) -->
+  <section>
+    <div class="container">
+      <div class="sec-title">
+        <span class="sub">REAL WORK PROCESS</span>
+        <h2>100% 대표 직접 시공 · 실제 현장 작업 과정</h2>
+        <p>정밀 탐지부터 무분진 최소 굴착, 배관 보수, 깔끔한 미장 마감까지 모든 공정을 직접 책임집니다.</p>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="20240215_113840.jpg" alt="세버린 아쿠아폰 청음식 누수탐지" />
+          <div class="photo-caption">
+            <span class="photo-step">STEP 01 · 정밀 탐지</span>
+            <h4>청음식·압력식 비파괴 탐지</h4>
+            <p>독일 세버린 아쿠아폰 등 전문 장비로 바닥을 깨기 전 미세한 누수 지점을 정확히 포착합니다.</p>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="20240217_100306.jpg" alt="집진기 연결 무분진 최소 굴착" />
+          <div class="photo-caption">
+            <span class="photo-step">STEP 02 · 무분진 굴착</span>
+            <h4>집진기 연결 최소 범위 굴착</h4>
+            <p>실내 먼지 날림을 최소화하는 전용 집진기를 연결하여 꼭 필요한 부분만 최소한으로 굴착합니다.</p>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="20240217_103001.jpg" alt="공압 거품 테스트 누수 확인" />
+          <div class="photo-caption">
+            <span class="photo-step">STEP 03 · 원인 확증</span>
+            <h4>누수 지점 육안 및 거품 확인</h4>
+            <p>공압 테스트를 통해 누수 부위의 공기 방울을 고객님께 직접 확인시켜 드린 후 수리를 진행합니다.</p>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="20240216_135821.jpg" alt="누수 배관 정품 자재 교체 보수" />
+          <div class="photo-caption">
+            <span class="photo-step">STEP 04 · 배관 보수</span>
+            <h4>정품 배관 자재 완벽 교체 수리</h4>
+            <p>터지거나 노후된 부속 및 배관을 정품 자재로 견고하게 교체하고 2차 압력 테스트로 누수 0%를 검증합니다.</p>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="20240217_114749.jpg" alt="수평 몰탈 시멘트 미장 마감" />
+          <div class="photo-caption">
+            <span class="photo-step">STEP 05 · 미장 마감</span>
+            <h4>깔끔한 수평 몰탈 미장 작업</h4>
+            <p>배관 보수 완료 후 기존 바닥 높이에 맞춰 단차 없이 매끈하게 시멘트 미장 마감을 진행합니다.</p>
+          </div>
+        </div>
+        <div class="photo-card">
+          <img src="20240216_144809.jpg" alt="최소 범위 원상복구 완료 현장" />
+          <div class="photo-caption">
+            <span class="photo-step">STEP 06 · 원상 복구</span>
+            <h4>최소 피해 원상복구 완료</h4>
+            <p>거실 마루와 문틀 손상을 최소화한 깔끔한 마무리로 일상생활 복귀를 빠르게 도와드립니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 핵심 차별화 3가지 -->
+  <section class="bg-gray">
+    <div class="container">
+      <div class="sec-title">
+        <span class="sub">WHY SEYOUNG NUSU</span>
+        <h2>포항세영누수탐지가 선택받는 이유</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">01</div>
+          <h3>국가기술자격증 보유 전문가</h3>
+          <p>무자격 중개업체가 아닙니다. 국가기술자격을 갖춘 대표가 직접 방문하여 탐지부터 방수·타일 원상복구까지 책임 시공합니다.</p>
+          <div class="tag-list">
+            <span class="tag">#온수온돌기능사</span>
+            <span class="tag">#방수기능사</span>
+            <span class="tag">#타일기능사</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">02</div>
+          <h3>최첨단 정밀 탐지 장비 완비</h3>
+          <p>감으로 바닥을 깨지 않습니다. 세버린 청음탐지기, 고해상도 열화상 카메라, 관로탐지기, 배관 내시경 등 정밀 장비로 정확히 찾아냅니다.</p>
+          <div class="tag-list">
+            <span class="tag">#청음식탐지</span>
+            <span class="tag">#열화상카메라</span>
+            <span class="tag">#배관내시경</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">03</div>
+          <h3>일상생활배상책임보험 서류 지원</h3>
+          <p>아랫집 피해 보상 및 우리 집 손해방지비용 보험 청구가 막막하신가요? 보험사 제출용 필수 서류 일체를 누락 없이 발급해 드립니다.</p>
+          <div class="tag-list">
+            <span class="tag">#누수소견서</span>
+            <span class="tag">#견적서·입금확인증</span>
+            <span class="tag">#시공사진대지</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 현장 시공사례 하이라이트 (사진 3장 + 블로그/유튜브 연결) -->
+  <section>
+    <div class="container">
+      <div class="sec-title">
+        <span class="sub">FIELD PORTFOLIO</span>
+        <h2>포항 지역 실제 누수 해결 현장</h2>
+        <p>주방 싱크대 하부, 거실 난방 배관, 욕실 인접 구간 등 다양한 아파트·주택 누수를 정확히 해결합니다.</p>
+      </div>
+      <div class="case-grid" style="margin-bottom: 32px;">
+        <div class="case-card">
+          <img src="20240312_094449.jpg" alt="주방 싱크대 하부 바닥 누수 탐지" />
+          <div class="case-body">
+            <h4>주방 싱크대 하부 습기·누수 진단</h4>
+            <p>장판 아래로 스며든 물기의 정확한 원인을 추적하여 수도·온수 배관 누수 여부를 정밀 판별</p>
+          </div>
+        </div>
+        <div class="case-card">
+          <img src="20240215_120015.jpg" alt="벽체 인접 매립 배관 정밀 굴착" />
+          <div class="case-body">
+            <h4>벽체·문틀 인접 매립 배관 정밀 보수</h4>
+            <p>좁고 까다로운 벽면 모서리 구간의 매립 배관 누수도 주변 마감재 손상을 최소화하여 안전하게 굴착</p>
+          </div>
+        </div>
+        <div class="case-card">
+          <img src="20240215_153303.jpg" alt="배관 수리 후 바닥 평탄화 미장 완료" />
+          <div class="case-body">
+            <h4>배관 교체 후 바닥 평탄화 마감</h4>
+            <p>장판 재시공 시 울퉁불퉁함이 없도록 전용 몰탈로 매끄럽게 바닥 수평 마감 완료</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 유튜브 & 블로그 연결 카드 -->
+      <div class="media-grid">
+        <div class="media-box youtube">
+          <div>
+            <span class="media-label">YOUTUBE · 누수인사이드</span>
+            <h3>생생한 현장 누수탐지·수리 영상</h3>
+            <p>장비로 미세한 누수음을 잡아내는 과정부터 배관 수리, 마감 작업까지 가감 없이 공개하는 공식 유튜브 채널입니다.</p>
+          </div>
+          <a href="https://www.youtube.com/@nusuinside" target="_blank" rel="noopener" class="btn-yt">▶ 유튜브 '누수인사이드' 영상 보러가기</a>
+        </div>
+        <div class="media-box blog">
+          <div>
+            <span class="media-label">NAVER BLOG · 시공사례 기록</span>
+            <h3>포항 아파트·주택 실제 시공 일지</h3>
+            <p>포항 각 지역 현장의 누수 원인 분석, 압력 테스트 결과, 배관 교체 및 방수 시공 사진을 꼼꼼하게 기록한 공식 블로그입니다.</p>
+          </div>
+          <a href="https://blog.naver.com/synusu" target="_blank" rel="noopener" class="btn-blog">N 네이버 블로그 시공사례 보러가기</a>
+        </div>
+      </div>
+
+      <!-- 보험 청구 안내 박스 -->
+      <div class="insurance-box" style="margin-top: 36px;">
+        <div class="insurance-text">
+          <h3>누수 보험 청구, 서류 때문에 고민하지 마세요</h3>
+          <p>화재보험·실손보험 내 <strong>일상생활배상책임특약</strong> 가입 시 아랫집 누수 피해 및 손해방지비용 보상이 가능합니다. 시공 완료 후 보험사 제출에 필요한 서류를 깔끔하게 정리해 드립니다.</p>
+          <div class="doc-badges">
+            <span class="doc-badge">✔ 누수 기술 소견서</span>
+            <span class="doc-badge">✔ 상세 견적서</span>
+            <span class="doc-badge">✔ 입금확인증(영수증)</span>
+            <span class="doc-badge">✔ 공정별 사진대지</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 하단 사업자 정보 -->
+  <footer>
+    <div class="footer-inner">
+      <strong>포항세영누수탐지</strong>
+      <div class="footer-info">
+        대표 : 이연세 &nbsp;|&nbsp; 상담문의 : 010-2823-0482<br />
+        출장지역 : 포항시 남구·북구 전 지역 (연일, 효자, 양덕, 문덕, 오천, 흥해, 장성 등) 및 경주 인근<br />
+        주요업무 : 비파괴 정밀 누수탐지, 수도·보일러·난방 배관공사, 욕실·베란다 방수, 타일 보수, 보험 청구 서류 발급<br />
+        <span style="display:inline-block; margin-top:8px; color:#64748b;">Copyright © 포항세영누수탐지 (seyoungnusu.co.kr). All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 모바일 하단 고정 전화/문자 바 -->
+  <div class="bottom-bar">
+    <a href="tel:010-2823-0482" class="bar-call">📞 전화 상담 연결</a>
+    <a href="sms:010-2823-0482" class="bar-sms">💬 문자 문의</a>
+  </div>
+
+</body>
+</html>
